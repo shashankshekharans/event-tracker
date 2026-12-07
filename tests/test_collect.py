@@ -61,5 +61,53 @@ class CollectionTests(unittest.TestCase):
         self.assertEqual(result["candidate_links"], ["https://event.example/home-expo-2027"])
 
 
+    def test_recognises_events_two_years_ahead(self):
+        from tracker.paths import planning_years
+        year = planning_years()[-1]
+        html = f'<p>Mumbai 12 - 14 March {year} <a href="/mumbai/">Explore Now</a></p>'
+        included, _ = discover_event_links("https://organizer.example/", html)
+        self.assertEqual(len(included), 1)
+
+    def test_robots_disallowed_page_is_blocked_without_fetching(self):
+        from tracker.collect import scan_source, source_spec
+        fetched = []
+        result = scan_source(source_spec(approved("https://organizer.example/calendar")),
+                             fetch_page=lambda url: fetched.append(url) or "",
+                             allowed=lambda url: False)
+        self.assertEqual(result["outcome"], "BLOCKED")
+        self.assertIn("robots.txt", result["error"])
+        self.assertEqual(fetched, [])
+
+    def test_missing_page_keeps_http_status_in_error(self):
+        import requests
+        from tracker.collect import scan_source, source_spec
+
+        def missing(url):
+            response = requests.Response()
+            response.status_code = 404
+            raise requests.HTTPError("404 Client Error", response=response)
+
+        result = scan_source(source_spec(approved("https://organizer.example/calendar")), fetch_page=missing)
+        self.assertEqual(result["error"], "HTTP 404: https://organizer.example/calendar")
+
+    def test_robots_rules_follow_rfc_9309(self):
+        from tracker.collect import robots_allows_from
+        self.assertTrue(robots_allows_from(404, "", "https://a.example/events"))
+        self.assertFalse(robots_allows_from(503, "", "https://a.example/events"))
+        self.assertFalse(robots_allows_from(200, "User-agent: *\nDisallow: /events", "https://a.example/events"))
+        self.assertTrue(robots_allows_from(200, "User-agent: *\nDisallow: /admin", "https://a.example/events"))
+
+
+    def test_speaker_and_award_links_are_kept_as_opportunities(self):
+        html = """<a href="/call-for-speakers">Call for Speakers</a>
+        <a href="/awards/nominations">Submit your nomination</a>
+        <a href="/awards/2023-winners">2023 Award winners</a>"""
+        included, _ = discover_event_links("https://summit.example/", html)
+        kinds = {item["url"]: item.get("opportunity_kind") for item in included}
+        self.assertEqual(kinds["https://summit.example/call-for-speakers"], "SPEAKER")
+        self.assertEqual(kinds["https://summit.example/awards/nominations"], "AWARD")
+        self.assertNotIn("https://summit.example/awards/2023-winners", kinds)
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -9,7 +9,7 @@ from tracker.store import EventStore
 
 class BatchTests(unittest.TestCase):
     def test_valid_assessment_updates_details_without_shortlist(self):
-        with tempfile.TemporaryDirectory(dir=Path.cwd()) as directory:
+        with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as directory:
             root = Path(directory)
             store = EventStore(root / "events.sqlite")
             event_id = store.upsert_event(
@@ -36,7 +36,7 @@ class BatchTests(unittest.TestCase):
             self.assertEqual(repeated["accepted"], [event_id])
 
     def test_stale_assessment_cannot_replace_newer_event(self):
-        with tempfile.TemporaryDirectory(dir=Path.cwd()) as directory:
+        with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as directory:
             root = Path(directory)
             store = EventStore(root / "events.sqlite")
             event_id = store.upsert_event(

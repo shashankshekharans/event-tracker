@@ -2,7 +2,9 @@ __pycache__/
 *.pyc
 data/*.sqlite
 data/*.xlsx
+/Event_Tracker.xlsx
 data/discovered_links.json
+data/candidate_pages.json
 data/http_cache/
 .superpowers/
 tmp*/

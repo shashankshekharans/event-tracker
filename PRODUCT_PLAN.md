@@ -26,15 +26,13 @@ The planning horizon carried forward from the original brief is November 2026 th
 
 Success means an evidence-backed, usable shortlist, visible collection gaps, and shortlist marks that survive refreshes and changes to an event. The populated tracker must show whether the discovered events and available evidence are useful before dashboard work begins.
 
-### Current implementation checkpoint — 18 November 2026
+### Current implementation checkpoint — 7 December 2026
 
-The Excel tracker is the Stage 0 review tool. Start Here links to the Events schedule, Dates Pending, Speaker Opportunities, Awards and CEO Opportunities, and the evidence reference sheets. The latest edition audit reconciled 224 event records into 73 scheduled entries and 151 pending entries. The 200+ scheduled-event target remains open. Use sourced historical timing or an organizer's announcement to set planning windows for pending entries.
+The Excel tracker is the production tool, and the output stays Excel-based for now. Coverage is all of India, and the planning horizon rolls: the current year and the next two. Start Here links to the Dashboard (formula tiles, eight slicers, pivot charts), Pivot Analysis, one master Events table, Speaker Opportunities, Awards and CEO Opportunities, Source Health and the Data Dictionary. The Events table carries Status, Verification, Priority and Sector, and every opportunity row has its own shortlist mark.
 
-The workbook has eight speaker routes and nine awards, competition or leadership leads. Separate Yes/No shortlists support internal review. Event marks follow the event between the schedule and pending worksheets. During the workbook pilot, the team can assess the value of these fields for the later browser dashboard.
+The workbook holds 280 event records: 131 upcoming, 12 ended and 137 with dates to be announced. Of the upcoming records, 43 are organizer-confirmed, 41 previously recorded and 47 auto leads that need organizer confirmation. There are 80 speaker routes and 148 award and CEO leads. The 200+ organizer-confirmed target remains open; verifying auto leads is the main route toward it.
 
-The local Python collector uses reviewed source records, bounded sequential crawling, a short-lived local cache and guarded redirects. The most recent crawl checked 20 registered sources, fetched 37 pages, found 209 unique candidate links and staged 239 accumulated candidate records.
-
-10times, WHR.ai, AllEvents, WeMilap, India Expo Centre & Mart, sources returning access restrictions, and sources awaiting permission review remain disabled. Continue adding only source-backed event editions and report the source coverage limit if permitted sources do not reach 200.
+The registry has 203 sources, 105 enabled after an automatic access review of the page, robots.txt and linked terms. The collector checks robots.txt for every page. The latest crawl fetched 380 pages and staged 3,204 cumulative candidate links. Sources whose terms refuse automated collection stay disabled, including 10times, WHR.ai, AllEvents and WeMilap, as do access-blocked sources and the 66 pages awaiting a person's review. See the [release notes](docs/release_2026-12-07.md).
 
 ## 2. Approaches and staged architecture
 

@@ -15,7 +15,12 @@ from urllib.parse import parse_qsl, urlencode, urldefrag, urljoin, urlsplit, url
 
 from bs4 import BeautifulSoup
 import requests
+from urllib.robotparser import RobotFileParser
 
+from tracker.paths import DATA, year_pattern
+
+YEARS = year_pattern()
+USER_AGENT_TOKEN = "AAJEventResearch"
 
 EVENT_TERMS = re.compile(
     r"\b(expo|exhibition|fair|summit|conclave|conference|congress|trade\s?show|"
@@ -28,10 +33,10 @@ DATED_EVENT_CONTEXT = re.compile(
     r"jul(?:y)?|aug(?:ust)?|sep(?:t(?:ember)?)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)"
     r"|(?:jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|jun(?:e)?|"
     r"jul(?:y)?|aug(?:ust)?|sep(?:t(?:ember)?)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)"
-    r"\s+\d{1,2}\s*(?:-|–|to)\s*\d{1,2})[\s,–-]{0,30}20(?:26|27)\b",
+    r"\s+\d{1,2}\s*(?:-|–|to)\s*\d{1,2})[\s,–-]{0,30}" + YEARS + r"\b",
     re.I,
 )
-DETAIL_EVENT_PATH = re.compile(r"/calendar_event/|/(?:event|expo|exhibition|fair|show|summit|conference)[-_a-z0-9./]*20(?:26|27)[-_a-z0-9./]*$", re.I)
+DETAIL_EVENT_PATH = re.compile(r"/calendar_event/|/(?:event|expo|exhibition|fair|show|summit|conference)[-_a-z0-9./]*" + YEARS + r"[-_a-z0-9./]*$", re.I)
 REJECT_TERMS = re.compile(
     r"privacy|cookie|terms|contact|about|login|sign.?in|register|registration|"
     r"enquire|enquiry|exhibit.?now|advertis|gallery|photo|video|facebook|"
@@ -44,11 +49,34 @@ ALLOWED_EVENT_PATH = re.compile(
     r"calendar|calendar_event|bookfair|bookfairs|summit|conference|congress)(/|[-_0-9]|$)",
     re.I,
 )
+SPEAKER_TERMS = re.compile(
+    r"call[\s_-]+for[\s_-]+(?:speakers?|papers?|abstracts?|proposals?|presentations?|sessions?)|"
+    r"speaker[\s_-]+(?:application|nomination|registration|opportunit|submission|proposal)|"
+    r"(?:become|be)[\s_-]+a[\s_-]+speaker|apply[\s_-]+to[\s_-]+speak|speak[\s_-]+at|\bcfp\b|panel(?:ist)?[\s_-]+nomination",
+    re.I,
+)
+AWARD_TERMS = re.compile(
+    r"\bawards?\b|nominations?|\bnominate\b|call[\s_-]+for[\s_-]+(?:entries|applications)|submit[\s_-]+(?:entry|entries)|"
+    r"excellence[\s_-]+awards?|\bhonours\b|\bjury\b",
+    re.I,
+)
+
+
+def opportunity_kind(label: str, url: str) -> str | None:
+    """SPEAKER or AWARD when a link is a route to a stage or an award entry."""
+    text = f"{label} {urlsplit(url).path}"
+    if SPEAKER_TERMS.search(text):
+        return "SPEAKER"
+    if AWARD_TERMS.search(text) and not re.search(r"winners?|gallery|photos?|past|archive|20(?:1\d|2[0-4])", text, re.I):
+        return "AWARD"
+    return None
+
+
 BLOCKED_EXTENSIONS = re.compile(r"\.(?:jpe?g|png|gif|webp|svg|mp4|mov|zip|docx?|xlsx?|pptx?|pdf)$", re.I)
 TRACKING_PARAMS = {"utm_source", "utm_medium", "utm_campaign", "utm_term", "utm_content", "fbclid", "gclid"}
 BLOCKED_HOSTS = {"facebook.com", "instagram.com", "linkedin.com", "youtube.com", "youtu.be", "x.com", "twitter.com", "docs.google.com", "accounts.google.com"}
 HTTP = requests.Session()
-HTTP.headers.update({"User-Agent": "AAJEventResearch/0.2 (local public event research)"})
+HTTP.headers.update({"User-Agent": f"{USER_AGENT_TOKEN}/0.3 (local public event research)"})
 
 
 class CrawlBlockedError(ValueError):
@@ -201,6 +229,11 @@ def discover_event_links(base_url: str, html: str) -> tuple[list[dict], list[dic
                 label = title.get_text(" ", strip=True)
                 context = card.get_text(" ", strip=True)
         context = re.sub(r"\s+", " ", context).strip()[:500]
+        kind = opportunity_kind(label, url)
+        if kind and _host_allowed(url, base_url) and not BLOCKED_EXTENSIONS.search(urlsplit(url).path):
+            candidates.setdefault(url, {"url": url, "label": label or kind.title(), "discovered_from": base_url,
+                                        "observed_date_city_text": context, "opportunity_kind": kind})
+            continue
         dated_event_context = DATED_EVENT_CONTEXT.search(context)
         reason = _rejection_reason(url, label, base_url)
         if reason == "no_event_signal" and dated_event_context:
@@ -223,7 +256,7 @@ def discover_event_links(base_url: str, html: str) -> tuple[list[dict], list[dic
 
 
 def _fetch_bytes(url: str, timeout=(5, 20)) -> tuple[bytes, str]:
-    cache_dir = Path("data/http_cache")
+    cache_dir = DATA / "http_cache"
     cache_path = cache_dir / (hashlib.sha256(canonicalize_url(url).encode()).hexdigest() + ".json")
     if cache_path.exists():
         try:
@@ -262,7 +295,7 @@ def _fetch_bytes(url: str, timeout=(5, 20)) -> tuple[bytes, str]:
 
 
 def _has_fresh_cache(url: str) -> bool:
-    cache_path = Path("data/http_cache") / (hashlib.sha256(canonicalize_url(url).encode()).hexdigest() + ".json")
+    cache_path = DATA / "http_cache" / (hashlib.sha256(canonicalize_url(url).encode()).hexdigest() + ".json")
     if not cache_path.exists():
         return False
     try:
@@ -270,6 +303,34 @@ def _has_fresh_cache(url: str) -> bool:
         return time.time() - cached["saved_at"] < 86400
     except (OSError, ValueError, KeyError, json.JSONDecodeError):
         return False
+
+
+def robots_allows_from(status: int | None, body: str, url: str) -> bool:
+    """Apply RFC 9309: a missing robots.txt (4xx) allows; an unreachable one (5xx/none) disallows."""
+    if status is None or status >= 500:
+        return False
+    if 400 <= status < 500:
+        return True
+    parser = RobotFileParser()
+    parser.parse(body.splitlines())
+    return parser.can_fetch(USER_AGENT_TOKEN, url)
+
+
+_ROBOTS: dict[str, tuple[int | None, str]] = {}
+
+
+def robots_allows(url: str) -> bool:
+    """Check the site's robots.txt once per host per run."""
+    parts = urlsplit(url)
+    origin = f"{parts.scheme}://{parts.netloc}"
+    if origin not in _ROBOTS:
+        try:
+            response = HTTP.get(origin + "/robots.txt", timeout=(5, 15))
+            _ROBOTS[origin] = (response.status_code, response.text if response.ok else "")
+        except requests.RequestException:
+            _ROBOTS[origin] = (None, "")
+    status, body = _ROBOTS[origin]
+    return robots_allows_from(status, body, url)
 
 
 def fetch_html(url: str) -> str:
@@ -294,14 +355,16 @@ def _pdf_candidates(source: SourceSpec, text: str) -> list[dict]:
         line = re.sub(r"\s+", " ", raw_line).strip(" |\t-")
         if len(line) < 8 or len(line) > 500 or not EVENT_TERMS.search(line):
             continue
-        if not re.search(r"20(?:26|27)", line):
+        if not re.search(YEARS, line):
             continue
         candidates.append({"url": source.url, "label": line, "discovered_from": source.url,
                            "observed_date_city_text": line, "source_type": "government_calendar_pdf"})
     return candidates
 
 
-def scan_source(source: SourceSpec, fetch_page=fetch_html, sleep=time.sleep) -> dict:
+def scan_source(source: SourceSpec, fetch_page=fetch_html, sleep=time.sleep, allowed=None) -> dict:
+    if allowed is None:
+        allowed = robots_allows if fetch_page is fetch_html else (lambda url: True)
     checked_at = datetime.now(timezone.utc).isoformat()
     result = {"source_id": source.id, "url": source.url, "publisher": source.publisher,
               "source_layer": source.source_layer, "scope": source.scope,
@@ -315,13 +378,18 @@ def scan_source(source: SourceSpec, fetch_page=fetch_html, sleep=time.sleep) -> 
         result["error"] = source.permission_reason or "Source is not explicitly enabled for permitted use."
         return result
 
+    if not allowed(source.url):
+        result["outcome"] = "BLOCKED"
+        result["error"] = f"robots.txt disallows {source.url}"
+        return result
+
     if source.content_type == "pdf":
         try:
             text = fetch_pdf_text(source.url)
             result["pages_fetched"] = 1
             result["candidates"] = _pdf_candidates(source, text)
             result["outcome"] = "SUCCESS_WITH_EVENTS" if result["candidates"] else "SUCCESS_EMPTY"
-            snapshot = Path("data/source_snapshots") / f"{source.id}.txt"
+            snapshot = DATA / "source_snapshots" / f"{source.id}.txt"
             snapshot.parent.mkdir(parents=True, exist_ok=True)
             snapshot.write_text(text, encoding="utf-8")
         except CrawlBlockedError as error:
@@ -348,6 +416,9 @@ def scan_source(source: SourceSpec, fetch_page=fetch_html, sleep=time.sleep) -> 
         if page_url in seen_pages:
             continue
         seen_pages.add(page_url)
+        if depth and not allowed(page_url):
+            rejected.append({"url": page_url, "label": "", "reason": "robots_disallowed"})
+            continue
         cache_hit = fetch_page is fetch_html and _has_fresh_cache(page_url)
         if not cache_hit:
             if uncached_requests:
@@ -365,13 +436,10 @@ def scan_source(source: SourceSpec, fetch_page=fetch_html, sleep=time.sleep) -> 
         except requests.HTTPError as error:
             failures += 1
             status = getattr(error.response, "status_code", None)
-            if status in (401, 403, 404, 410, 429):
-                result["error"] = f"HTTP {status}: {page_url}"
+            result["error"] = f"HTTP {status}: {page_url}" if status else str(error)
             if status in (401, 403, 429):
                 blocked = True
                 break
-            else:
-                result["error"] = str(error)
         except CrawlBlockedError as error:
             failures += 1
             blocked = True
@@ -395,9 +463,9 @@ def scan_source(source: SourceSpec, fetch_page=fetch_html, sleep=time.sleep) -> 
     return result
 
 
-def scan_sources(sources: list[SourceSpec | dict | str], fetch_html=fetch_html, sleep=time.sleep) -> dict:
+def scan_sources(sources: list[SourceSpec | dict | str], fetch_html=fetch_html, sleep=time.sleep, allowed=None) -> dict:
     """Run sources sequentially; unreviewed legacy URLs never make requests."""
-    source_results = [scan_source(source_spec(source), fetch_page=fetch_html, sleep=sleep)
+    source_results = [scan_source(source_spec(source), fetch_page=fetch_html, sleep=sleep, allowed=allowed)
                       for source in sources]
     all_candidates: dict[str, dict] = {}
     for result in source_results:

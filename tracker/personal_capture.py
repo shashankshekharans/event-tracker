@@ -11,15 +11,16 @@ from urllib.parse import urljoin, urlsplit
 
 from bs4 import BeautifulSoup
 
-from tracker.collect import canonicalize_url
+from tracker.collect import YEARS, canonicalize_url
+from tracker.paths import DATA
 
 
-LOCAL_ROOT = Path("data/personal_capture")
+LOCAL_ROOT = DATA / "personal_capture"
 MONTH = r"jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|jun(?:e)?|jul(?:y)?|aug(?:ust)?|sep(?:tember)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?"
 DATE_HINT = re.compile(
-    rf"\b(?:\d{{1,2}}\s*[-–]\s*\d{{1,2}}\s+)?(?:{MONTH})\s+\d{{1,2}}[\s,/-]*20(?:26|27)\b"
-    rf"|\b\d{{1,2}}(?:\s*[-–]\s*\d{{1,2}})?\s+(?:{MONTH})[\s,]*20(?:26|27)\b"
-    r"|\b20(?:26|27)-\d{2}-\d{2}\b",
+    rf"\b(?:\d{{1,2}}\s*[-–]\s*\d{{1,2}}\s+)?(?:{MONTH})\s+\d{{1,2}}[\s,/-]*{YEARS}\b"
+    rf"|\b\d{{1,2}}(?:\s*[-–]\s*\d{{1,2}})?\s+(?:{MONTH})[\s,]*{YEARS}\b"
+    rf"|\b{YEARS}-\d{{2}}-\d{{2}}\b",
     re.I,
 )
 ACTION_LABEL = re.compile(r"^(?:more events?|view all|see all|sign.?in|log.?in|register|interested|follow|share|next|previous|home)$", re.I)

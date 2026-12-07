@@ -52,6 +52,27 @@ class EventStore:
                 )"""
             )
 
+            connection.execute(
+                """CREATE TABLE IF NOT EXISTS opportunity_marks (
+                    opportunity_key TEXT PRIMARY KEY,
+                    shortlisted INTEGER NOT NULL DEFAULT 0
+                )"""
+            )
+
+    def set_opportunity_mark(self, key: str, marked: bool) -> None:
+        """Shortlist mark for an award, CEO or speaker-lead row that has no event edition."""
+        with closing(self._connect()) as connection, connection:
+            connection.execute(
+                "INSERT INTO opportunity_marks (opportunity_key, shortlisted) VALUES (?, ?) "
+                "ON CONFLICT(opportunity_key) DO UPDATE SET shortlisted = excluded.shortlisted",
+                (key, int(marked)),
+            )
+
+    def opportunity_marks(self) -> dict[str, bool]:
+        with closing(self._connect()) as connection, connection:
+            return {key: bool(mark) for key, mark in connection.execute(
+                "SELECT opportunity_key, shortlisted FROM opportunity_marks")}
+
     def _connect(self):
         return sqlite3.connect(self.path)
 
