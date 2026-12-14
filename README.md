@@ -4,20 +4,20 @@ A promising event lands in your inbox. The audience looks right. The venue is wi
 
 **Event Tracker turns that moment of doubt into a better decision.** It gives anyone researching events a calendar they can question: open a listing, follow its dates to the source and decide whether it deserves a visit, a stall, a speaker pitch or an award entry. Mark the promising ones in Excel and share a shortlist others can inspect for themselves.
 
-**[Download the populated workbook](docs/Event_Tracker.xlsx?raw=true)** · [Project plan](PRODUCT_PLAN.md) · [Developer handoff](AGENTS.md) · [7 December 2026 release notes](docs/release_2026-12-07.md)
+**[Download the populated workbook](docs/Event_Tracker.xlsx?raw=true)** · [Project plan](PRODUCT_PLAN.md) · [Developer handoff](AGENTS.md) · [14 December 2026 update notes](docs/release_2026-12-14.md)
 
 ## Inside the workbook
 
-The 7 December 2026 edition covers all of India from December 2026 through 2028, with particular attention to Delhi NCR, warehousing, transport and e-commerce.
+The 14 December 2026 edition covers all of India from December 2026 through 2028, with particular attention to Delhi NCR, warehousing, transport and e-commerce.
 
 | Open this tab | When you want to… |
 | --- | --- |
 | Start Here | Jump to any tab and read the weekly routine. |
 | Dashboard | See the headline numbers, the monthly pipeline by region and the pivot charts. Click a slicer (Region, Suitability, Priority, Verification, Sector, Event type, Shortlist, Month) to filter every chart at once. |
 | Pivot Analysis | Drill into the pivot tables behind the charts: month by region, verification by priority, sector by suitability, city, speaker routes and award categories. |
-| Events | Work one master table of 280 editions: 131 upcoming, 12 ended and 137 with dates still to be announced. The Verification column separates 43 organizer-confirmed and 41 previously recorded upcoming dates from 47 auto leads that still need an organizer check. |
-| Speaker Opportunities | Evaluate 80 routes to a stage: eight published calls, four call-for-speaker pages found by the scanner and 68 upcoming conferences whose programmes may take a speaker. |
-| Awards and CEO Opportunities | Explore 148 leads: 36 curated awards, rankings, competitions and CEO platforms, 104 award or nomination pages found by the scanner and eight award events. |
+| Events | Work one master table of 281 editions: 130 upcoming, 14 ended and 137 with dates still to be announced. The Verification column separates 41 organizer-confirmed and 41 previously recorded upcoming dates from 48 auto leads that still need an organizer check. |
+| Speaker Opportunities | Evaluate 84 routes to a stage: eight published calls, four call-for-speaker pages found by the scanner and 72 upcoming conferences whose programmes may take a speaker. |
+| Awards and CEO Opportunities | Explore 149 leads: 36 curated awards, rankings, competitions and CEO platforms, 105 award or nomination pages found by the scanner and eight award events. |
 | Source Health and Data Dictionary | See which registered sources were scanned, what each produced and which are refused by their terms or robots.txt; look up any label. |
 
 A practical first move is to click **Delhi NCR** and **GREEN** on the Dashboard slicers, then open **Events**, filter **Status** to Upcoming and set **Shortlist** to **Yes** on the editions worth pursuing. Speaker routes and award leads have their own Shortlist column, so the team can pursue a panel even when it passes on an exhibition stall.

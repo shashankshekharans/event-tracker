@@ -1,441 +1,5 @@
 [
   {
-    "key": "lead-8e57032fcda2aa",
-    "name": "12th India International Textile Machinery Exhibition 2026",
-    "city": "Greater Noida",
-    "start": "2026-12-04",
-    "end": "2026-12-09",
-    "url": "https://corporate.india-itme.com/itme2026/",
-    "details": {
-      "event_type": "EXHIBITION",
-      "industry": "Apparel, textiles and footwear; Industrial manufacturing; Technology and startups",
-      "suitability": "GREEN",
-      "suitability_reason": "Keyword match: Apparel, textiles and footwear, Industrial manufacturing, Construction and building products. Auto-assessed from the listing; confirm before acting.",
-      "region": "Delhi NCR",
-      "venue": "India expo Centre and Mart (IEML), Greater Noida",
-      "organizer": "India International Textile Machinery Exhibitions Society (India ITME Society)",
-      "audit_status": "Auto lead",
-      "verification": "Lead - verify with organizer",
-      "date_certainty": "AUTO-EXTRACTED FROM LISTING",
-      "lead_sources": "trade-calendar-bern",
-      "source_crosscheck_url": "https://www.indembassybern.gov.in/content/Calendar-of-Trade-Fairs-for-2026-and-2027.pdf",
-      "last_checked": "2026-12-07",
-      "overview": "Textile engineering and technology exhibition, showcasing innovations across 20 chapters of the textile value chain.",
-      "missing_information": "Organizer confirmation of edition, dates and venue; exhibitor and footfall figures",
-      "participation": "Visit; check stall and speaking options"
-    }
-  },
-  {
-    "key": "lead-cc57791f753f4430",
-    "name": "IMME 2026",
-    "city": "Kolkata",
-    "start": "2026-12-07",
-    "end": "2026-12-07",
-    "url": "https://expomap.ru/en/expo/imme",
-    "details": {
-      "event_type": "UNKNOWN",
-      "suitability": "UNKNOWN",
-      "suitability_reason": "Not enough information to assess product fit. Auto-assessed from the listing; confirm before acting.",
-      "region": "Kolkata",
-      "audit_status": "Auto lead",
-      "verification": "Lead - verify with organizer",
-      "date_certainty": "AUTO-EXTRACTED FROM LISTING",
-      "lead_sources": "dir-expomap",
-      "last_checked": "2026-12-07",
-      "missing_information": "Organizer confirmation of edition, dates and venue; exhibitor and footfall figures",
-      "participation": "Visit; check stall and speaking options"
-    }
-  },
-  {
-    "key": "lead-55532b3ab6043072",
-    "name": "B2Bs for UK Responsible Mining Critical Minerals Delegation",
-    "city": "Kolkata",
-    "start": "2026-12-08",
-    "end": "2026-12-08",
-    "url": "https://www.ficci.in/event-details/26112614878387",
-    "details": {
-      "event_type": "UNKNOWN",
-      "suitability": "UNKNOWN",
-      "suitability_reason": "Not enough information to assess product fit. Auto-assessed from the listing; confirm before acting.",
-      "region": "Kolkata",
-      "audit_status": "Auto lead",
-      "verification": "Lead - verify with organizer",
-      "date_certainty": "AUTO-EXTRACTED FROM LISTING",
-      "lead_sources": "ficci-events",
-      "last_checked": "2026-12-07",
-      "missing_information": "Organizer confirmation of edition, dates and venue; exhibitor and footfall figures",
-      "participation": "Visit; check stall and speaking options"
-    }
-  },
-  {
-    "key": "lead-856e8e89cdfd0534",
-    "name": "Medicall Expo - Mumbai 2026",
-    "city": "Mumbai",
-    "start": "2026-12-08",
-    "end": "2026-12-08",
-    "url": "https://expomap.ru/en/expo/medicall-expo-mumbai",
-    "details": {
-      "event_type": "EXHIBITION",
-      "industry": "Pharma, healthcare and wellness",
-      "suitability": "GREEN",
-      "suitability_reason": "Keyword match: Pharma, healthcare and wellness. Auto-assessed from the listing; confirm before acting.",
-      "region": "Mumbai",
-      "audit_status": "Auto lead",
-      "verification": "Lead - verify with organizer",
-      "date_certainty": "AUTO-EXTRACTED FROM LISTING",
-      "lead_sources": "dir-expomap",
-      "last_checked": "2026-12-07",
-      "missing_information": "Organizer confirmation of edition, dates and venue; exhibitor and footfall figures",
-      "participation": "Visit; check stall and speaking options"
-    }
-  },
-  {
-    "key": "lead-84dc96afd329bf78",
-    "name": "Two Day Executive Training Programme on Japanese HRM Data Analytics and AI Applications in HRM",
-    "city": "New Delhi",
-    "start": "2026-12-08",
-    "end": "2026-12-09",
-    "url": "https://www.ficci.in/event-details/23102641106113",
-    "details": {
-      "event_type": "UNKNOWN",
-      "industry": "Technology and startups",
-      "suitability": "UNKNOWN",
-      "suitability_reason": "Not enough information to assess product fit. Auto-assessed from the listing; confirm before acting.",
-      "region": "Delhi NCR",
-      "audit_status": "Auto lead",
-      "verification": "Lead - verify with organizer",
-      "date_certainty": "AUTO-EXTRACTED FROM LISTING",
-      "lead_sources": "ficci-events",
-      "last_checked": "2026-12-07",
-      "missing_information": "Organizer confirmation of edition, dates and venue; exhibitor and footfall figures",
-      "participation": "Visit; check stall and speaking options"
-    }
-  },
-  {
-    "key": "lead-5325f7f110f753ea",
-    "name": "Wofx – World Furniture Expo 2026",
-    "city": "Mumbai",
-    "start": "2026-12-08",
-    "end": "2026-12-08",
-    "url": "https://expomap.ru/en/expo/wofx-world-furniture-expo",
-    "details": {
-      "event_type": "EXHIBITION",
-      "industry": "Home, furniture and gifting",
-      "suitability": "GREEN",
-      "suitability_reason": "Keyword match: Home, furniture and gifting. Auto-assessed from the listing; confirm before acting.",
-      "region": "Mumbai",
-      "audit_status": "Auto lead",
-      "verification": "Lead - verify with organizer",
-      "date_certainty": "AUTO-EXTRACTED FROM LISTING",
-      "lead_sources": "dir-expomap",
-      "last_checked": "2026-12-07",
-      "missing_information": "Organizer confirmation of edition, dates and venue; exhibitor and footfall figures",
-      "participation": "Visit; check stall and speaking options"
-    }
-  },
-  {
-    "key": "lead-f5457c4d501be4df",
-    "name": "4th Certification Training Program on Carbon Markets",
-    "city": "Navi Mumbai",
-    "start": "2026-12-09",
-    "end": "2026-12-10",
-    "url": "https://www.ficci.in/event-details/21102600197686",
-    "details": {
-      "event_type": "UNKNOWN",
-      "suitability": "UNKNOWN",
-      "suitability_reason": "Not enough information to assess product fit. Auto-assessed from the listing; confirm before acting.",
-      "region": "Mumbai",
-      "audit_status": "Auto lead",
-      "verification": "Lead - verify with organizer",
-      "date_certainty": "AUTO-EXTRACTED FROM LISTING",
-      "lead_sources": "ficci-events",
-      "last_checked": "2026-12-07",
-      "missing_information": "Organizer confirmation of edition, dates and venue; exhibitor and footfall figures",
-      "participation": "Visit; check stall and speaking options"
-    }
-  },
-  {
-    "key": "lead-a8a2508914ebb3f8",
-    "name": "Annapoorna Inter Food 2026",
-    "city": "Mumbai",
-    "start": "2026-12-09",
-    "end": "2026-12-11",
-    "url": "https://www.ficci.in/event-details/12012601731884",
-    "details": {
-      "event_type": "UNKNOWN",
-      "industry": "Food and beverage",
-      "suitability": "AMBER",
-      "suitability_reason": "Check restricted products (food). Auto-assessed from the listing; confirm before acting.",
-      "region": "Mumbai",
-      "audit_status": "Auto lead",
-      "verification": "Lead - verify with organizer",
-      "date_certainty": "AUTO-EXTRACTED FROM LISTING",
-      "lead_sources": "ficci-events",
-      "last_checked": "2026-12-07",
-      "missing_information": "Organizer confirmation of edition, dates and venue; exhibitor and footfall figures",
-      "participation": "Visit; check stall and speaking options"
-    }
-  },
-  {
-    "key": "lead-09587241b09742bb",
-    "name": "Homtex 2026",
-    "city": "New Delhi",
-    "start": "2026-12-09",
-    "end": "2026-12-09",
-    "url": "https://expomap.ru/en/expo/homtex",
-    "details": {
-      "event_type": "UNKNOWN",
-      "industry": "Apparel, textiles and footwear",
-      "suitability": "GREEN",
-      "suitability_reason": "Keyword match: Apparel, textiles and footwear. Auto-assessed from the listing; confirm before acting.",
-      "region": "Delhi NCR",
-      "audit_status": "Auto lead",
-      "verification": "Lead - verify with organizer",
-      "date_certainty": "AUTO-EXTRACTED FROM LISTING",
-      "lead_sources": "dir-expomap",
-      "last_checked": "2026-12-07",
-      "missing_information": "Organizer confirmation of edition, dates and venue; exhibitor and footfall figures",
-      "participation": "Visit; check stall and speaking options"
-    }
-  },
-  {
-    "key": "lead-1149fb59fbd5c5ba",
-    "name": "Hygienex Asia 2026",
-    "city": "Mumbai",
-    "start": "2026-12-09",
-    "end": "2026-12-09",
-    "url": "https://expomap.ru/en/expo/hygienex-asia",
-    "details": {
-      "event_type": "UNKNOWN",
-      "suitability": "UNKNOWN",
-      "suitability_reason": "Not enough information to assess product fit. Auto-assessed from the listing; confirm before acting.",
-      "region": "Mumbai",
-      "audit_status": "Auto lead",
-      "verification": "Lead - verify with organizer",
-      "date_certainty": "AUTO-EXTRACTED FROM LISTING",
-      "lead_sources": "dir-expomap",
-      "last_checked": "2026-12-07",
-      "missing_information": "Organizer confirmation of edition, dates and venue; exhibitor and footfall figures",
-      "participation": "Visit; check stall and speaking options"
-    }
-  },
-  {
-    "key": "lead-113c215fde7bcf76",
-    "name": "Kisan Agri Show Pune 2026",
-    "city": "Pune",
-    "start": "2026-12-09",
-    "end": "2026-12-09",
-    "url": "https://expomap.ru/en/expo/kisan-agri-show-pune",
-    "details": {
-      "event_type": "EXHIBITION",
-      "suitability": "UNKNOWN",
-      "suitability_reason": "Not enough information to assess product fit. Auto-assessed from the listing; confirm before acting.",
-      "region": "Western India",
-      "audit_status": "Auto lead",
-      "verification": "Lead - verify with organizer",
-      "date_certainty": "AUTO-EXTRACTED FROM LISTING",
-      "lead_sources": "dir-expomap",
-      "last_checked": "2026-12-07",
-      "missing_information": "Organizer confirmation of edition, dates and venue; exhibitor and footfall figures",
-      "participation": "Visit; check stall and speaking options"
-    }
-  },
-  {
-    "key": "lead-d8c0b55a092336aa",
-    "name": "Municipalika 2026",
-    "city": "New Delhi",
-    "start": "2026-12-09",
-    "end": "2026-12-09",
-    "url": "https://expomap.ru/en/expo/municipalika",
-    "details": {
-      "event_type": "UNKNOWN",
-      "suitability": "UNKNOWN",
-      "suitability_reason": "Not enough information to assess product fit. Auto-assessed from the listing; confirm before acting.",
-      "region": "Delhi NCR",
-      "audit_status": "Auto lead",
-      "verification": "Lead - verify with organizer",
-      "date_certainty": "AUTO-EXTRACTED FROM LISTING",
-      "lead_sources": "dir-expomap",
-      "last_checked": "2026-12-07",
-      "missing_information": "Organizer confirmation of edition, dates and venue; exhibitor and footfall figures",
-      "participation": "Visit; check stall and speaking options"
-    }
-  },
-  {
-    "key": "lead-7db19e9fec0ebc31",
-    "name": "Non Woven Tech Asia 2026",
-    "city": "Mumbai",
-    "start": "2026-12-09",
-    "end": "2026-12-09",
-    "url": "https://expomap.ru/en/expo/non-woven-tech-asia",
-    "details": {
-      "event_type": "UNKNOWN",
-      "industry": "Technology and startups",
-      "suitability": "UNKNOWN",
-      "suitability_reason": "Not enough information to assess product fit. Auto-assessed from the listing; confirm before acting.",
-      "region": "Mumbai",
-      "audit_status": "Auto lead",
-      "verification": "Lead - verify with organizer",
-      "date_certainty": "AUTO-EXTRACTED FROM LISTING",
-      "lead_sources": "dir-expomap",
-      "last_checked": "2026-12-07",
-      "missing_information": "Organizer confirmation of edition, dates and venue; exhibitor and footfall figures",
-      "participation": "Visit; check stall and speaking options"
-    }
-  },
-  {
-    "key": "lead-d2052a85c2e045",
-    "name": "TFI - TEXTILE FAIRS INDIA 2026",
-    "city": "New Delhi",
-    "start": "2026-12-09",
-    "end": "2026-12-11",
-    "url": "https://www.indembastana.gov.in/content/Calendar-of-Upcoming-Trade-Events_2026.pdf",
-    "details": {
-      "event_type": "EXHIBITION",
-      "industry": "Apparel, textiles and footwear; Industrial manufacturing; Construction and building products",
-      "suitability": "GREEN",
-      "suitability_reason": "Keyword match: Apparel, textiles and footwear, Industrial manufacturing, Construction and building products. Auto-assessed from the listing; confirm before acting.",
-      "region": "Delhi NCR",
-      "venue": "ITPO Bharat Mandapam, New Delhi",
-      "audit_status": "Auto lead",
-      "verification": "Lead - verify with organizer",
-      "date_certainty": "AUTO-EXTRACTED FROM LISTING",
-      "lead_sources": "trade-calendar-astana",
-      "last_checked": "2026-12-07",
-      "overview": "Textile and apparel trade fair, bringing together manufacturers, exporters, and buyers across the textile",
-      "missing_information": "Organizer confirmation of edition, dates and venue; exhibitor and footfall figures",
-      "participation": "Visit; check stall and speaking options"
-    }
-  },
-  {
-    "key": "lead-ad2365961f8d877c",
-    "name": "Alucast 2026",
-    "city": "New Delhi",
-    "start": "2026-12-10",
-    "end": "2026-12-10",
-    "url": "https://expomap.ru/en/expo/alucast",
-    "details": {
-      "event_type": "UNKNOWN",
-      "suitability": "UNKNOWN",
-      "suitability_reason": "Not enough information to assess product fit. Auto-assessed from the listing; confirm before acting.",
-      "region": "Delhi NCR",
-      "audit_status": "Auto lead",
-      "verification": "Lead - verify with organizer",
-      "date_certainty": "AUTO-EXTRACTED FROM LISTING",
-      "lead_sources": "dir-expomap",
-      "last_checked": "2026-12-07",
-      "missing_information": "Organizer confirmation of edition, dates and venue; exhibitor and footfall figures",
-      "participation": "Visit; check stall and speaking options"
-    }
-  },
-  {
-    "key": "lead-e55b04197d0a7933",
-    "name": "Cosmoprof India Mumbai 2026",
-    "city": "Mumbai",
-    "start": "2026-12-10",
-    "end": "2026-12-10",
-    "url": "https://expomap.ru/en/expo/cosmoprof-india-mumbai",
-    "details": {
-      "event_type": "UNKNOWN",
-      "industry": "Beauty and personal care",
-      "suitability": "GREEN",
-      "suitability_reason": "Keyword match: Beauty and personal care. Auto-assessed from the listing; confirm before acting.",
-      "region": "Mumbai",
-      "audit_status": "Auto lead",
-      "verification": "Lead - verify with organizer",
-      "date_certainty": "AUTO-EXTRACTED FROM LISTING",
-      "lead_sources": "dir-expomap",
-      "last_checked": "2026-12-07",
-      "missing_information": "Organizer confirmation of edition, dates and venue; exhibitor and footfall figures",
-      "participation": "Visit; check stall and speaking options"
-    }
-  },
-  {
-    "key": "lead-ece059458694d7a0",
-    "name": "Doors and Windows 2026",
-    "city": "New Delhi",
-    "start": "2026-12-10",
-    "end": "2026-12-10",
-    "url": "https://expomap.ru/en/expo/doors-and-windows",
-    "details": {
-      "event_type": "UNKNOWN",
-      "suitability": "UNKNOWN",
-      "suitability_reason": "Not enough information to assess product fit. Auto-assessed from the listing; confirm before acting.",
-      "region": "Delhi NCR",
-      "audit_status": "Auto lead",
-      "verification": "Lead - verify with organizer",
-      "date_certainty": "AUTO-EXTRACTED FROM LISTING",
-      "lead_sources": "dir-expomap",
-      "last_checked": "2026-12-07",
-      "missing_information": "Organizer confirmation of edition, dates and venue; exhibitor and footfall figures",
-      "participation": "Visit; check stall and speaking options"
-    }
-  },
-  {
-    "key": "lead-ed2101eeb2d4670b",
-    "name": "FICCI New Product Development Programme",
-    "city": "New Delhi",
-    "start": "2026-12-10",
-    "end": "2026-12-10",
-    "url": "https://www.ficci.in/event-details/29102647190468",
-    "details": {
-      "event_type": "UNKNOWN",
-      "suitability": "UNKNOWN",
-      "suitability_reason": "Not enough information to assess product fit. Auto-assessed from the listing; confirm before acting.",
-      "region": "Delhi NCR",
-      "audit_status": "Auto lead",
-      "verification": "Lead - verify with organizer",
-      "date_certainty": "AUTO-EXTRACTED FROM LISTING",
-      "lead_sources": "ficci-events",
-      "last_checked": "2026-12-07",
-      "missing_information": "Organizer confirmation of edition, dates and venue; exhibitor and footfall figures",
-      "participation": "Visit; check stall and speaking options"
-    }
-  },
-  {
-    "key": "lead-94ead304fdde17ca",
-    "name": "Glass Technology India 2026",
-    "city": "New Delhi",
-    "start": "2026-12-10",
-    "end": "2026-12-10",
-    "url": "https://expomap.ru/en/expo/glass-technology-india",
-    "details": {
-      "event_type": "UNKNOWN",
-      "industry": "Technology and startups; Construction and building products",
-      "suitability": "GREEN",
-      "suitability_reason": "Keyword match: Construction and building products. Auto-assessed from the listing; confirm before acting.",
-      "region": "Delhi NCR",
-      "audit_status": "Auto lead",
-      "verification": "Lead - verify with organizer",
-      "date_certainty": "AUTO-EXTRACTED FROM LISTING",
-      "lead_sources": "dir-expomap",
-      "last_checked": "2026-12-07",
-      "missing_information": "Organizer confirmation of edition, dates and venue; exhibitor and footfall figures",
-      "participation": "Visit; check stall and speaking options"
-    }
-  },
-  {
-    "key": "lead-a0a217f9e59dd8c9",
-    "name": "Zak Aluminium Extrusions Expo 2026",
-    "city": "New Delhi",
-    "start": "2026-12-10",
-    "end": "2026-12-10",
-    "url": "https://expomap.ru/en/expo/zak-aluminium-extrusions-expo",
-    "details": {
-      "event_type": "EXHIBITION",
-      "suitability": "UNKNOWN",
-      "suitability_reason": "Not enough information to assess product fit. Auto-assessed from the listing; confirm before acting.",
-      "region": "Delhi NCR",
-      "audit_status": "Auto lead",
-      "verification": "Lead - verify with organizer",
-      "date_certainty": "AUTO-EXTRACTED FROM LISTING",
-      "lead_sources": "dir-expomap",
-      "last_checked": "2026-12-07",
-      "missing_information": "Organizer confirmation of edition, dates and venue; exhibitor and footfall figures",
-      "participation": "Visit; check stall and speaking options"
-    }
-  },
-  {
     "key": "lead-2fb0cf4df8fbd616",
     "name": "FICCI TCF NITI Aayog Conclave on Trust Based Governance",
     "city": "New Delhi",
@@ -451,7 +15,7 @@
       "verification": "Lead - verify with organizer",
       "date_certainty": "AUTO-EXTRACTED FROM LISTING",
       "lead_sources": "ficci-events",
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-14",
       "missing_information": "Organizer confirmation of edition, dates and venue; exhibitor and footfall figures",
       "participation": "Visit; check stall and speaking options"
     }
@@ -473,7 +37,7 @@
       "verification": "Lead - verify with organizer",
       "date_certainty": "AUTO-EXTRACTED FROM LISTING",
       "lead_sources": "ficci-events",
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-14",
       "missing_information": "Organizer confirmation of edition, dates and venue; exhibitor and footfall figures",
       "participation": "Visit; check stall and speaking options"
     }
@@ -494,7 +58,28 @@
       "verification": "Lead - verify with organizer",
       "date_certainty": "AUTO-EXTRACTED FROM LISTING",
       "lead_sources": "ficci-events",
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-14",
+      "missing_information": "Organizer confirmation of edition, dates and venue; exhibitor and footfall figures",
+      "participation": "Visit; check stall and speaking options"
+    }
+  },
+  {
+    "key": "lead-7558456211ac1f97",
+    "name": "Silica Week 2026",
+    "city": "Chennai",
+    "start": "2026-12-15",
+    "end": "2026-12-15",
+    "url": "https://expomap.ru/en/conference/silica-week",
+    "details": {
+      "event_type": "UNKNOWN",
+      "suitability": "UNKNOWN",
+      "suitability_reason": "Not enough information to assess product fit. Auto-assessed from the listing; confirm before acting.",
+      "region": "Chennai",
+      "audit_status": "Auto lead",
+      "verification": "Lead - verify with organizer",
+      "date_certainty": "AUTO-EXTRACTED FROM LISTING",
+      "lead_sources": "dir-expomap",
+      "last_checked": "2026-12-14",
       "missing_information": "Organizer confirmation of edition, dates and venue; exhibitor and footfall figures",
       "participation": "Visit; check stall and speaking options"
     }
@@ -515,7 +100,29 @@
       "verification": "Lead - verify with organizer",
       "date_certainty": "AUTO-EXTRACTED FROM LISTING",
       "lead_sources": "ficci-events",
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-14",
+      "missing_information": "Organizer confirmation of edition, dates and venue; exhibitor and footfall figures",
+      "participation": "Visit; check stall and speaking options"
+    }
+  },
+  {
+    "key": "lead-fc68f294abb70f7e",
+    "name": "Acetech - New Delhi 2026",
+    "city": "New Delhi",
+    "start": "2026-12-17",
+    "end": "2026-12-17",
+    "url": "https://expomap.ru/en/expo/acetech-new-delhi",
+    "details": {
+      "event_type": "UNKNOWN",
+      "industry": "Technology and startups",
+      "suitability": "UNKNOWN",
+      "suitability_reason": "Not enough information to assess product fit. Auto-assessed from the listing; confirm before acting.",
+      "region": "Delhi NCR",
+      "audit_status": "Auto lead",
+      "verification": "Lead - verify with organizer",
+      "date_certainty": "AUTO-EXTRACTED FROM LISTING",
+      "lead_sources": "dir-expomap",
+      "last_checked": "2026-12-14",
       "missing_information": "Organizer confirmation of edition, dates and venue; exhibitor and footfall figures",
       "participation": "Visit; check stall and speaking options"
     }
@@ -538,8 +145,159 @@
       "verification": "Lead - verify with organizer",
       "date_certainty": "AUTO-EXTRACTED FROM LISTING",
       "lead_sources": "trade-calendar-astana",
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-14",
       "overview": "Platform for showcasing innovations in construction, interiors, and real estate.",
+      "missing_information": "Organizer confirmation of edition, dates and venue; exhibitor and footfall figures",
+      "participation": "Visit; check stall and speaking options"
+    }
+  },
+  {
+    "key": "lead-42b0d4c6020f156e",
+    "name": "Led Expo Mumbai December 2026",
+    "city": "New Delhi",
+    "start": "2026-12-17",
+    "end": "2026-12-17",
+    "url": "https://expomap.ru/en/expo/led-expo-mumbai",
+    "details": {
+      "event_type": "EXHIBITION",
+      "industry": "Consumer electronics and appliances",
+      "suitability": "GREEN",
+      "suitability_reason": "Keyword match: Consumer electronics and appliances. Auto-assessed from the listing; confirm before acting.",
+      "region": "Delhi NCR",
+      "audit_status": "Auto lead",
+      "verification": "Lead - verify with organizer",
+      "date_certainty": "AUTO-EXTRACTED FROM LISTING",
+      "lead_sources": "dir-expomap",
+      "last_checked": "2026-12-14",
+      "missing_information": "Organizer confirmation of edition, dates and venue; exhibitor and footfall figures",
+      "participation": "Visit; check stall and speaking options"
+    }
+  },
+  {
+    "key": "lead-45036cd58c32ceb9",
+    "name": "Light + LED Expo (New Delhi) 2026",
+    "city": "New Delhi",
+    "start": "2026-12-17",
+    "end": "2026-12-17",
+    "url": "https://expomap.ru/en/expo/light-led-expo-delhi",
+    "details": {
+      "event_type": "EXHIBITION",
+      "industry": "Consumer electronics and appliances",
+      "suitability": "GREEN",
+      "suitability_reason": "Keyword match: Consumer electronics and appliances. Auto-assessed from the listing; confirm before acting.",
+      "region": "Delhi NCR",
+      "audit_status": "Auto lead",
+      "verification": "Lead - verify with organizer",
+      "date_certainty": "AUTO-EXTRACTED FROM LISTING",
+      "lead_sources": "dir-expomap",
+      "last_checked": "2026-12-14",
+      "missing_information": "Organizer confirmation of edition, dates and venue; exhibitor and footfall figures",
+      "participation": "Visit; check stall and speaking options"
+    }
+  },
+  {
+    "key": "lead-fb6de8678f3f00b7",
+    "name": "FICCI CFO Council Conference: Governance Reforms and Growth Stewardship",
+    "city": "Kolkata",
+    "start": "2026-12-18",
+    "end": "2026-12-18",
+    "url": "https://www.ficci.in/event-details/30102634593461",
+    "details": {
+      "event_type": "CONFERENCE_SUMMIT",
+      "suitability": "UNKNOWN",
+      "suitability_reason": "Not enough information to assess product fit. Auto-assessed from the listing; confirm before acting.",
+      "region": "Kolkata",
+      "audit_status": "Auto lead",
+      "verification": "Lead - verify with organizer",
+      "date_certainty": "AUTO-EXTRACTED FROM LISTING",
+      "lead_sources": "ficci-events",
+      "last_checked": "2026-12-14",
+      "missing_information": "Organizer confirmation of edition, dates and venue; exhibitor and footfall figures",
+      "participation": "Visit; check stall and speaking options"
+    }
+  },
+  {
+    "key": "lead-7551e8d584e56019",
+    "name": "IHFF 2026",
+    "city": "Mumbai",
+    "start": "2026-12-18",
+    "end": "2026-12-18",
+    "url": "https://expomap.ru/en/expo/ihff",
+    "details": {
+      "event_type": "UNKNOWN",
+      "suitability": "UNKNOWN",
+      "suitability_reason": "Not enough information to assess product fit. Auto-assessed from the listing; confirm before acting.",
+      "region": "Mumbai",
+      "audit_status": "Auto lead",
+      "verification": "Lead - verify with organizer",
+      "date_certainty": "AUTO-EXTRACTED FROM LISTING",
+      "lead_sources": "dir-expomap",
+      "last_checked": "2026-12-14",
+      "missing_information": "Organizer confirmation of edition, dates and venue; exhibitor and footfall figures",
+      "participation": "Visit; check stall and speaking options"
+    }
+  },
+  {
+    "key": "lead-91da4239144bd9d4",
+    "name": "India Diagnostic Expo - Hyderabad 2026",
+    "city": "Hyderabad",
+    "start": "2026-12-18",
+    "end": "2026-12-18",
+    "url": "https://expomap.ru/en/expo/india-diagnostic-expo-hyderabad",
+    "details": {
+      "event_type": "EXHIBITION",
+      "industry": "Pharma, healthcare and wellness",
+      "suitability": "GREEN",
+      "suitability_reason": "Keyword match: Pharma, healthcare and wellness. Auto-assessed from the listing; confirm before acting.",
+      "region": "Hyderabad",
+      "audit_status": "Auto lead",
+      "verification": "Lead - verify with organizer",
+      "date_certainty": "AUTO-EXTRACTED FROM LISTING",
+      "lead_sources": "dir-expomap",
+      "last_checked": "2026-12-14",
+      "missing_information": "Organizer confirmation of edition, dates and venue; exhibitor and footfall figures",
+      "participation": "Visit; check stall and speaking options"
+    }
+  },
+  {
+    "key": "lead-27baa289526663a4",
+    "name": "India Med Expo - Hyderabad 2026",
+    "city": "Hyderabad",
+    "start": "2026-12-18",
+    "end": "2026-12-18",
+    "url": "https://expomap.ru/en/expo/india-med-expo-hyderabad",
+    "details": {
+      "event_type": "EXHIBITION",
+      "suitability": "UNKNOWN",
+      "suitability_reason": "Not enough information to assess product fit. Auto-assessed from the listing; confirm before acting.",
+      "region": "Hyderabad",
+      "audit_status": "Auto lead",
+      "verification": "Lead - verify with organizer",
+      "date_certainty": "AUTO-EXTRACTED FROM LISTING",
+      "lead_sources": "dir-expomap",
+      "last_checked": "2026-12-14",
+      "missing_information": "Organizer confirmation of edition, dates and venue; exhibitor and footfall figures",
+      "participation": "Visit; check stall and speaking options",
+      "possible_duplicate": "india-med-expo-hyderabad-2027"
+    }
+  },
+  {
+    "key": "lead-258b1bac217dde41",
+    "name": "National Expo 2026",
+    "city": "Raipur",
+    "start": "2026-12-18",
+    "end": "2026-12-18",
+    "url": "https://expomap.ru/en/expo/national-expo",
+    "details": {
+      "event_type": "EXHIBITION",
+      "suitability": "UNKNOWN",
+      "suitability_reason": "Not enough information to assess product fit. Auto-assessed from the listing; confirm before acting.",
+      "region": "Central India",
+      "audit_status": "Auto lead",
+      "verification": "Lead - verify with organizer",
+      "date_certainty": "AUTO-EXTRACTED FROM LISTING",
+      "lead_sources": "dir-expomap",
+      "last_checked": "2026-12-14",
       "missing_information": "Organizer confirmation of edition, dates and venue; exhibitor and footfall figures",
       "participation": "Visit; check stall and speaking options"
     }
@@ -561,7 +319,115 @@
       "verification": "Lead - verify with organizer",
       "date_certainty": "AUTO-EXTRACTED FROM LISTING",
       "lead_sources": "ficci-events",
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-14",
+      "missing_information": "Organizer confirmation of edition, dates and venue; exhibitor and footfall figures",
+      "participation": "Visit; check stall and speaking options"
+    }
+  },
+  {
+    "key": "lead-f675478d520dc7b6",
+    "name": "Engiexpo – Industrial Machinery & Engineering Expo – Ahmedabad 2026",
+    "city": "Ahmedabad",
+    "start": "2026-12-19",
+    "end": "2026-12-19",
+    "url": "https://expomap.ru/en/expo/engiexpo-industrial-machinery-engineering-expo-ahmedabad",
+    "details": {
+      "event_type": "EXHIBITION",
+      "industry": "Industrial manufacturing",
+      "suitability": "GREEN",
+      "suitability_reason": "Keyword match: Industrial manufacturing. Auto-assessed from the listing; confirm before acting.",
+      "region": "Western India",
+      "audit_status": "Auto lead",
+      "verification": "Lead - verify with organizer",
+      "date_certainty": "AUTO-EXTRACTED FROM LISTING",
+      "lead_sources": "dir-expomap",
+      "last_checked": "2026-12-14",
+      "missing_information": "Organizer confirmation of edition, dates and venue; exhibitor and footfall figures",
+      "participation": "Visit; check stall and speaking options"
+    }
+  },
+  {
+    "key": "lead-2af2c69ea1dbaec1",
+    "name": "Wedding Syrup (Delhi) 2026",
+    "city": "New Delhi",
+    "start": "2026-12-20",
+    "end": "2026-12-20",
+    "url": "https://expomap.ru/en/expo/wedding-syrup-deli",
+    "details": {
+      "event_type": "UNKNOWN",
+      "suitability": "UNKNOWN",
+      "suitability_reason": "Not enough information to assess product fit. Auto-assessed from the listing; confirm before acting.",
+      "region": "Delhi NCR",
+      "audit_status": "Auto lead",
+      "verification": "Lead - verify with organizer",
+      "date_certainty": "AUTO-EXTRACTED FROM LISTING",
+      "lead_sources": "dir-expomap",
+      "last_checked": "2026-12-14",
+      "missing_information": "Organizer confirmation of edition, dates and venue; exhibitor and footfall figures",
+      "participation": "Visit; check stall and speaking options"
+    }
+  },
+  {
+    "key": "lead-50b864db2a159e94",
+    "name": "World Mithai Namkeen Convention & Expo 2026",
+    "city": "New Delhi",
+    "start": "2026-12-20",
+    "end": "2026-12-20",
+    "url": "https://expomap.ru/en/expo/world-mithai-namkeen-convention-expo",
+    "details": {
+      "event_type": "MIXED",
+      "suitability": "UNKNOWN",
+      "suitability_reason": "Not enough information to assess product fit. Auto-assessed from the listing; confirm before acting.",
+      "region": "Delhi NCR",
+      "audit_status": "Auto lead",
+      "verification": "Lead - verify with organizer",
+      "date_certainty": "AUTO-EXTRACTED FROM LISTING",
+      "lead_sources": "dir-expomap",
+      "last_checked": "2026-12-14",
+      "missing_information": "Organizer confirmation of edition, dates and venue; exhibitor and footfall figures",
+      "participation": "Visit; check stall and speaking options"
+    }
+  },
+  {
+    "key": "lead-3cfca36515d15b88",
+    "name": "China Homelife / China Machinex (CHMLX) India 2026",
+    "city": "Navi Mumbai",
+    "start": "2026-12-22",
+    "end": "2026-12-22",
+    "url": "https://expomap.ru/en/expo/china-homelife-china-machinex-chmlx-india",
+    "details": {
+      "event_type": "UNKNOWN",
+      "industry": "Home, furniture and gifting; Industrial manufacturing",
+      "suitability": "GREEN",
+      "suitability_reason": "Keyword match: Home, furniture and gifting, Industrial manufacturing. Auto-assessed from the listing; confirm before acting.",
+      "region": "Mumbai",
+      "audit_status": "Auto lead",
+      "verification": "Lead - verify with organizer",
+      "date_certainty": "AUTO-EXTRACTED FROM LISTING",
+      "lead_sources": "dir-expomap",
+      "last_checked": "2026-12-14",
+      "missing_information": "Organizer confirmation of edition, dates and venue; exhibitor and footfall figures",
+      "participation": "Visit; check stall and speaking options"
+    }
+  },
+  {
+    "key": "lead-dbab9632684e9644",
+    "name": "FICCI CASCADE Auto Rally",
+    "city": "New Delhi",
+    "start": "2026-12-26",
+    "end": "2026-12-26",
+    "url": "https://www.ficci.in/event-details/9122635183193",
+    "details": {
+      "event_type": "UNKNOWN",
+      "industry": "Automotive and EV",
+      "suitability": "GREEN",
+      "suitability_reason": "Keyword match: Automotive and EV. Auto-assessed from the listing; confirm before acting.",
+      "region": "Delhi NCR",
+      "audit_status": "Auto lead",
+      "verification": "Lead - verify with organizer",
+      "date_certainty": "AUTO-EXTRACTED FROM LISTING",
+      "lead_sources": "ficci-events",
+      "last_checked": "2026-12-14",
       "missing_information": "Organizer confirmation of edition, dates and venue; exhibitor and footfall figures",
       "participation": "Visit; check stall and speaking options"
     }
@@ -584,7 +450,7 @@
       "verification": "Lead - verify with organizer",
       "date_certainty": "AUTO-EXTRACTED FROM LISTING",
       "lead_sources": "trade-calendar-astana",
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-14",
       "overview": "India’slargest trade and consumer exhibition, showcasing products and services across diverse sectors including textiles, handicrafts, food, technology, and infrastructure.",
       "missing_information": "Organizer confirmation of edition, dates and venue; exhibitor and footfall figures",
       "participation": "Visit; check stall and speaking options"
@@ -607,7 +473,28 @@
       "verification": "Lead - verify with organizer",
       "date_certainty": "AUTO-EXTRACTED FROM LISTING",
       "lead_sources": "ficci-events",
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-14",
+      "missing_information": "Organizer confirmation of edition, dates and venue; exhibitor and footfall figures",
+      "participation": "Visit; check stall and speaking options"
+    }
+  },
+  {
+    "key": "lead-447d6836ca123e06",
+    "name": "India International Farming Expo 2027",
+    "city": "New Delhi",
+    "start": "2027-01-06",
+    "end": "2027-01-06",
+    "url": "https://expomap.ru/en/expo/india-international-farming-expo",
+    "details": {
+      "event_type": "EXHIBITION",
+      "suitability": "UNKNOWN",
+      "suitability_reason": "Not enough information to assess product fit. Auto-assessed from the listing; confirm before acting.",
+      "region": "Delhi NCR",
+      "audit_status": "Auto lead",
+      "verification": "Lead - verify with organizer",
+      "date_certainty": "AUTO-EXTRACTED FROM LISTING",
+      "lead_sources": "dir-expomap",
+      "last_checked": "2026-12-14",
       "missing_information": "Organizer confirmation of edition, dates and venue; exhibitor and footfall figures",
       "participation": "Visit; check stall and speaking options"
     }
@@ -629,7 +516,7 @@
       "verification": "Lead - verify with organizer",
       "date_certainty": "AUTO-EXTRACTED FROM LISTING",
       "lead_sources": "trade-calendar-astana",
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-14",
       "overview": "Mega multi-sectoral trade show aligned with Vibrant Gujarat Summit",
       "missing_information": "Organizer confirmation of edition, dates and venue; exhibitor and footfall figures",
       "participation": "Visit; check stall and speaking options"
@@ -652,7 +539,28 @@
       "verification": "Lead - verify with organizer",
       "date_certainty": "AUTO-EXTRACTED FROM LISTING",
       "lead_sources": "ficci-events",
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-14",
+      "missing_information": "Organizer confirmation of edition, dates and venue; exhibitor and footfall figures",
+      "participation": "Visit; check stall and speaking options"
+    }
+  },
+  {
+    "key": "lead-1e811e0a58e8b7ce",
+    "name": "Idac - New Delhi 2027",
+    "city": "New Delhi",
+    "start": "2027-01-14",
+    "end": "2027-01-14",
+    "url": "https://expomap.ru/en/expo/idac-new-delhi",
+    "details": {
+      "event_type": "UNKNOWN",
+      "suitability": "UNKNOWN",
+      "suitability_reason": "Not enough information to assess product fit. Auto-assessed from the listing; confirm before acting.",
+      "region": "Delhi NCR",
+      "audit_status": "Auto lead",
+      "verification": "Lead - verify with organizer",
+      "date_certainty": "AUTO-EXTRACTED FROM LISTING",
+      "lead_sources": "dir-expomap",
+      "last_checked": "2026-12-14",
       "missing_information": "Organizer confirmation of edition, dates and venue; exhibitor and footfall figures",
       "participation": "Visit; check stall and speaking options"
     }
@@ -673,7 +581,7 @@
       "verification": "Lead - verify with organizer",
       "date_certainty": "AUTO-EXTRACTED FROM LISTING",
       "lead_sources": "ficci-events",
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-14",
       "missing_information": "Organizer confirmation of edition, dates and venue; exhibitor and footfall figures",
       "participation": "Visit; check stall and speaking options"
     }
@@ -694,7 +602,29 @@
       "verification": "Lead - verify with organizer",
       "date_certainty": "AUTO-EXTRACTED FROM LISTING",
       "lead_sources": "ficci-events",
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-14",
+      "missing_information": "Organizer confirmation of edition, dates and venue; exhibitor and footfall figures",
+      "participation": "Visit; check stall and speaking options"
+    }
+  },
+  {
+    "key": "lead-8d50d9ac96701cbb",
+    "name": "Conference on Advancing Safety Across Oil Gas Transportation Pipelines and Storage Infrastructure",
+    "city": "New Delhi",
+    "start": "2027-01-18",
+    "end": "2027-01-18",
+    "url": "https://www.ficci.in/event-details/7122620112040",
+    "details": {
+      "event_type": "CONFERENCE_SUMMIT",
+      "industry": "Logistics, warehousing and supply chain",
+      "suitability": "GREEN",
+      "suitability_reason": "Keyword match: Logistics, warehousing and supply chain. Auto-assessed from the listing; confirm before acting.",
+      "region": "Delhi NCR",
+      "audit_status": "Auto lead",
+      "verification": "Lead - verify with organizer",
+      "date_certainty": "AUTO-EXTRACTED FROM LISTING",
+      "lead_sources": "ficci-events",
+      "last_checked": "2026-12-14",
       "missing_information": "Organizer confirmation of edition, dates and venue; exhibitor and footfall figures",
       "participation": "Visit; check stall and speaking options"
     }
@@ -715,7 +645,7 @@
       "verification": "Lead - verify with organizer",
       "date_certainty": "AUTO-EXTRACTED FROM LISTING",
       "lead_sources": "ficci-events",
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-14",
       "missing_information": "Organizer confirmation of edition, dates and venue; exhibitor and footfall figures",
       "participation": "Visit; check stall and speaking options"
     }
@@ -740,7 +670,7 @@
       "date_certainty": "AUTO-EXTRACTED FROM LISTING",
       "lead_sources": "trade-calendar-bern",
       "source_crosscheck_url": "https://www.indembassybern.gov.in/content/Calendar-of-Trade-Fairs-for-2026-and-2027.pdf",
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-14",
       "overview": "Textile and apparel trade fair, bringing together manufacturers, exporters, and buyers across the textile value chain.",
       "missing_information": "Organizer confirmation of edition, dates and venue; exhibitor and footfall figures",
       "participation": "Visit; check stall and speaking options"
@@ -764,7 +694,7 @@
       "verification": "Lead - verify with organizer",
       "date_certainty": "AUTO-EXTRACTED FROM LISTING",
       "lead_sources": "trade-calendar-astana",
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-14",
       "overview": "Home and Personal Care Ingredients Exhibition & Conference, focusing on raw materials and formulations",
       "missing_information": "Organizer confirmation of edition, dates and venue; exhibitor and footfall figures",
       "participation": "Visit; check stall and speaking options"
@@ -786,7 +716,7 @@
       "verification": "Lead - verify with organizer",
       "date_certainty": "AUTO-EXTRACTED FROM LISTING",
       "lead_sources": "ficci-events",
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-14",
       "missing_information": "Organizer confirmation of edition, dates and venue; exhibitor and footfall figures",
       "participation": "Visit; check stall and speaking options"
     }
@@ -807,7 +737,28 @@
       "verification": "Lead - verify with organizer",
       "date_certainty": "AUTO-EXTRACTED FROM LISTING",
       "lead_sources": "dir-expomap",
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-14",
+      "missing_information": "Organizer confirmation of edition, dates and venue; exhibitor and footfall figures",
+      "participation": "Visit; check stall and speaking options"
+    }
+  },
+  {
+    "key": "lead-93f19890ac6480db",
+    "name": "India Prefab Expo & Summit 2027",
+    "city": "New Delhi",
+    "start": "2027-02-11",
+    "end": "2027-02-11",
+    "url": "https://expomap.ru/en/expo/india-prefab-expo-summit",
+    "details": {
+      "event_type": "MIXED",
+      "suitability": "UNKNOWN",
+      "suitability_reason": "Not enough information to assess product fit. Auto-assessed from the listing; confirm before acting.",
+      "region": "Delhi NCR",
+      "audit_status": "Auto lead",
+      "verification": "Lead - verify with organizer",
+      "date_certainty": "AUTO-EXTRACTED FROM LISTING",
+      "lead_sources": "dir-expomap",
+      "last_checked": "2026-12-14",
       "missing_information": "Organizer confirmation of edition, dates and venue; exhibitor and footfall figures",
       "participation": "Visit; check stall and speaking options"
     }
@@ -828,7 +779,7 @@
       "verification": "Lead - verify with organizer",
       "date_certainty": "AUTO-EXTRACTED FROM LISTING",
       "lead_sources": "ficci-events",
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-14",
       "missing_information": "Organizer confirmation of edition, dates and venue; exhibitor and footfall figures",
       "participation": "Visit; check stall and speaking options"
     }
@@ -849,7 +800,7 @@
       "verification": "Lead - verify with organizer",
       "date_certainty": "AUTO-EXTRACTED FROM LISTING",
       "lead_sources": "ficci-events",
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-14",
       "missing_information": "Organizer confirmation of edition, dates and venue; exhibitor and footfall figures",
       "participation": "Visit; check stall and speaking options"
     }
@@ -870,7 +821,7 @@
       "verification": "Lead - verify with organizer",
       "date_certainty": "AUTO-EXTRACTED FROM LISTING",
       "lead_sources": "ficci-events",
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-14",
       "missing_information": "Organizer confirmation of edition, dates and venue; exhibitor and footfall figures",
       "participation": "Visit; check stall and speaking options"
     }
@@ -892,7 +843,28 @@
       "verification": "Lead - verify with organizer",
       "date_certainty": "AUTO-EXTRACTED FROM LISTING",
       "lead_sources": "ficci-events",
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-14",
+      "missing_information": "Organizer confirmation of edition, dates and venue; exhibitor and footfall figures",
+      "participation": "Visit; check stall and speaking options"
+    }
+  },
+  {
+    "key": "lead-174d047e642e5a5b",
+    "name": "iDAC Summit Nagpur 2027",
+    "city": "Nagpur",
+    "start": "2027-04-02",
+    "end": "2027-04-02",
+    "url": "https://idacexpo.in/summit",
+    "details": {
+      "event_type": "CONFERENCE_SUMMIT",
+      "suitability": "UNKNOWN",
+      "suitability_reason": "Not enough information to assess product fit. Auto-assessed from the listing; confirm before acting.",
+      "region": "Central India",
+      "audit_status": "Auto lead",
+      "verification": "Lead - verify with organizer",
+      "date_certainty": "AUTO-EXTRACTED FROM LISTING",
+      "lead_sources": "idac",
+      "last_checked": "2026-12-14",
       "missing_information": "Organizer confirmation of edition, dates and venue; exhibitor and footfall figures",
       "participation": "Visit; check stall and speaking options"
     }
@@ -913,7 +885,7 @@
       "verification": "Lead - verify with organizer",
       "date_certainty": "AUTO-EXTRACTED FROM LISTING",
       "lead_sources": "ficci-events",
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-14",
       "missing_information": "Organizer confirmation of edition, dates and venue; exhibitor and footfall figures",
       "participation": "Visit; check stall and speaking options"
     }
@@ -934,7 +906,7 @@
       "verification": "Lead - verify with organizer",
       "date_certainty": "AUTO-EXTRACTED FROM LISTING",
       "lead_sources": "ficci-events",
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-14",
       "missing_information": "Organizer confirmation of edition, dates and venue; exhibitor and footfall figures",
       "participation": "Visit; check stall and speaking options"
     }
@@ -959,8 +931,29 @@
       "date_certainty": "AUTO-EXTRACTED FROM LISTING",
       "lead_sources": "trade-calendar-bern",
       "source_crosscheck_url": "https://www.indembassybern.gov.in/content/Calendar-of-Trade-Fairs-for-2026-and-2027.pdf",
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-14",
       "overview": "Exhibition dedicated to plastics, petrochemicals, and allied machinery.",
+      "missing_information": "Organizer confirmation of edition, dates and venue; exhibitor and footfall figures",
+      "participation": "Visit; check stall and speaking options"
+    }
+  },
+  {
+    "key": "lead-67d7ee476db49ffa",
+    "name": "Matecia 2027",
+    "city": "New Delhi",
+    "start": "2027-08-19",
+    "end": "2027-08-19",
+    "url": "https://expomap.ru/en/expo/matecia",
+    "details": {
+      "event_type": "UNKNOWN",
+      "suitability": "UNKNOWN",
+      "suitability_reason": "Not enough information to assess product fit. Auto-assessed from the listing; confirm before acting.",
+      "region": "Delhi NCR",
+      "audit_status": "Auto lead",
+      "verification": "Lead - verify with organizer",
+      "date_certainty": "AUTO-EXTRACTED FROM LISTING",
+      "lead_sources": "dir-expomap",
+      "last_checked": "2026-12-14",
       "missing_information": "Organizer confirmation of edition, dates and venue; exhibitor and footfall figures",
       "participation": "Visit; check stall and speaking options"
     }
@@ -981,7 +974,7 @@
       "verification": "Lead - verify with organizer",
       "date_certainty": "AUTO-EXTRACTED FROM LISTING",
       "lead_sources": "org-india-health",
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-14",
       "missing_information": "Organizer confirmation of edition, dates and venue; exhibitor and footfall figures",
       "participation": "Visit; check stall and speaking options"
     }
@@ -1003,7 +996,7 @@
       "verification": "Lead - verify with organizer",
       "date_certainty": "AUTO-EXTRACTED FROM LISTING",
       "lead_sources": "dir-expomap",
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-14",
       "missing_information": "Organizer confirmation of edition, dates and venue; exhibitor and footfall figures",
       "participation": "Visit; check stall and speaking options"
     }
@@ -1024,7 +1017,28 @@
       "verification": "Lead - verify with organizer",
       "date_certainty": "AUTO-EXTRACTED FROM LISTING",
       "lead_sources": "media-cio100-india",
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-14",
+      "missing_information": "Organizer confirmation of edition, dates and venue; exhibitor and footfall figures",
+      "participation": "Visit; check stall and speaking options"
+    }
+  },
+  {
+    "key": "lead-655a2d924c884ce0",
+    "name": "Bauma Conexpo India 2028",
+    "city": "New Delhi",
+    "start": "2028-04-03",
+    "end": "2028-04-03",
+    "url": "https://expomap.ru/en/expo/bauma-conexpo-india",
+    "details": {
+      "event_type": "EXHIBITION",
+      "suitability": "UNKNOWN",
+      "suitability_reason": "Not enough information to assess product fit. Auto-assessed from the listing; confirm before acting.",
+      "region": "Delhi NCR",
+      "audit_status": "Auto lead",
+      "verification": "Lead - verify with organizer",
+      "date_certainty": "AUTO-EXTRACTED FROM LISTING",
+      "lead_sources": "dir-expomap",
+      "last_checked": "2026-12-14",
       "missing_information": "Organizer confirmation of edition, dates and venue; exhibitor and footfall figures",
       "participation": "Visit; check stall and speaking options"
     }
